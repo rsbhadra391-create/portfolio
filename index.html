@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhadra RS | BCA Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">Bhadra RS</a>
+  <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="themeBtn" aria-label="Toggle dark or light mode">◐</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="floaters" aria-hidden="true"><span>&lt;/&gt;</span><span>{ }</span><span>#include</span><span>print()</span></div>
+  <div>
+    <h1>BHADRA RS</h1>
+    <p class="role">BCA 1st-Year Student, <span id="typing"></span></p>
+    <p><strong>JAIN UNIVERSITY</strong></p>
+    <p>An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring computer science and developing practical skills through projects and continuous learning.</p>
+    <div class="row">
+      <a class="btn" href="assets/resume.pdf" download>Download Resume</a>
+      <a class="btn ghost" href="#projects">View My Projects</a>
+    </div>
+    <!-- Replace with your own profile links -->
+    <div class="row"><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <img class="photo" src="assets/profile.jpg" alt="Profile photo of Bhadra RS">
+</section>
+
+<section id="about" class="reveal">
+  <h2>About me</h2>
+  <!-- Edit these so they are true for you -->
+  <div class="grid">
+    <article class="card"><h3>Background</h3><p>I am in the first year of BCA at Jain University. Before this, I completed [course] at [school].</p></article>
+    <article class="card"><h3>Why BCA</h3><p>[Your reason, e.g. curiosity about how apps and websites work.]</p></article>
+    <article class="card"><h3>Interests</h3><p>Programming, web design and problem-solving.</p></article>
+    <article class="card"><h3>Goals</h3><p>Build strong fundamentals, finish real projects and work towards a career in [field].</p></article>
+  </div>
+</section>
+
+<section id="skills" class="reveal band">
+  <h2>Skills I’m building</h2>
+  <div class="grid" id="skillList"></div>
+</section>
+
+<section id="achievements" class="reveal featured">
+  <h2>Achievements</h2>
+  <p>Sample placeholders. Replace each with a genuine achievement or delete it.</p>
+  <div class="row" id="filters"></div>
+  <div class="grid" id="achievementList"></div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+  <p>Project ideas. Keep the ones you actually build.</p>
+  <div class="grid" id="projectList"></div>
+</section>
+
+<section id="certifications" class="reveal band">
+  <h2>Certifications</h2>
+  <div class="grid" id="certList"></div>
+</section>
+
+<section id="activities" class="reveal">
+  <h2>Workshops and activities</h2>
+  <ul class="timeline" id="activityList"></ul>
+</section>
+
+<section id="education" class="reveal band">
+  <h2>Education</h2>
+  <ul class="timeline">
+    <li><h3>Bachelor of Computer Applications, First Year</h3><p>College: Jain University (edit campus or college). University: Jain University. Expected graduation: [year].</p></li>
+    <li><h3>[Previous qualification]</h3><p>[School or board], [year]</p></li>
+  </ul>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Contact</h2>
+  <p><a href="mailto:you@example.com">you@example.com</a> · <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> · [Location, optional]</p>
+  <form id="form" novalidate>
+    <label>Name<input name="name"></label>
+    <label>Email<input name="email" type="email"></label>
+    <label>Subject<input name="subject"></label>
+    <label>Message<textarea name="message" rows="5"></textarea></label>
+    <button class="btn">Open in email app</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+</main>
+
+<dialog id="preview"><h3 id="previewTitle"></h3><img id="previewImg" alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+<a href="#home" id="topBtn" aria-label="Back to top">↑</a>
+<script src="js/script.js"></script>
+</body>
+</html>
